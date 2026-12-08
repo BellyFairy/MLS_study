@@ -1,8 +1,10 @@
 # 📘 MLS Study
 
 ## 🗂 Overview
-> A 10-week study log built on **ISLP(An Introduction to Statistical Learning with Python)**.
+> A 10-week study log built on **ISLP(An Introduction to Statistical Learning with Python)**. 
+<br>
 > For each topic, we **derive the key equations by hand -> implement them from scratch in NumPy -> verify them 1:1 against scikit-learn / statsmodels**.
+<br>
 > Wednesday -> Theory + Derivation / Saturday -> Kaggle Practice
 
 <br>
